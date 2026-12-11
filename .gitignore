@@ -1,0 +1,20 @@
+
+# Python virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Local database and backups
+honeypot.db
+honeypot_backup.db
+
+# Generated reports
+reports/*.csv
+
+# Environment variables
+.env
+
+# Editor settings
+.vscode/
